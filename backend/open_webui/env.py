@@ -92,7 +92,7 @@ SRC_LOG_LEVELS = {}  # Legacy variable, do not remove
 #     WEBUI_NAME += " (Open WebUI)"
 WEBUI_NAME = "KI Kanzlei"
 
-WEBUI_FAVICON_URL = "https://openwebui.com/favicon.png"
+WEBUI_FAVICON_URL = "/static/favicon.png"
 
 TRUSTED_SIGNATURE_KEY = os.environ.get("TRUSTED_SIGNATURE_KEY", "")
 

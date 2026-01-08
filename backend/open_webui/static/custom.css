@@ -1,0 +1,51 @@
+/* KI Kanzlei Custom Branding */
+/* Primary: HSL 215 85% 58% (#3B82F6 - similar blue) */
+
+:root {
+  --ki-primary: 215 85% 58%;
+  --ki-primary-color: hsl(215, 85%, 58%);
+}
+
+/* Override primary colors for light mode */
+.bg-blue-500,
+.bg-blue-600 {
+  background-color: hsl(215, 85%, 58%) !important;
+}
+
+.text-blue-500,
+.text-blue-600 {
+  color: hsl(215, 85%, 58%) !important;
+}
+
+.border-blue-500,
+.border-blue-600 {
+  border-color: hsl(215, 85%, 58%) !important;
+}
+
+/* Button hover states */
+.hover\:bg-blue-600:hover,
+.hover\:bg-blue-700:hover {
+  background-color: hsl(215, 85%, 48%) !important;
+}
+
+/* Focus ring */
+.focus\:ring-blue-500:focus {
+  --tw-ring-color: hsl(215, 85%, 58%);
+}
+
+/* Checkbox checked state */
+input[type='checkbox']:checked {
+  background-color: hsl(215, 85%, 58%) !important;
+  border-color: hsl(215, 85%, 58%) !important;
+}
+
+/* Primary gradient backgrounds */
+.from-blue-500,
+.from-blue-600 {
+  --tw-gradient-from: hsl(215, 85%, 58%);
+}
+
+.to-blue-500,
+.to-blue-600 {
+  --tw-gradient-to: hsl(215, 85%, 58%);
+}

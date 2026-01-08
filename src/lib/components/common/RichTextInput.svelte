@@ -1154,7 +1154,4 @@
 	</div>
 {/if}
 
-<div
-	bind:this={element}
-	class="relative w-full min-w-full {className} {!editable ? 'cursor-not-allowed' : ''}"
-/>
+<div bind:this={element} class="relative w-full min-w-full {className} {!editable ? 'cursor-not-allowed' : ''}"></div>
